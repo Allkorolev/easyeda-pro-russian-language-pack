@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+dist/
+upload/
+inspection.json
+app.js
+app.js.original
+iqha-ru/
+*.eprj
+*.eprj2
+*.epcb
+*.esch
+.env
+.env.*

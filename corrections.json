@@ -1,0 +1,374 @@
+{
+  "Other": {
+    "expected": "Другой",
+    "replacement": "Прочее"
+  },
+  "Multi-Layer": {
+    "expected": "Многослойная",
+    "replacement": "Многослойный"
+  },
+  "Pad": {
+    "expected": "Полигон",
+    "replacement": "Контактная площадка"
+  },
+  "Net": {
+    "expected": "Шина",
+    "replacement": "Цепь"
+  },
+  "Nets": {
+    "expected": "Шины",
+    "replacement": "Цепи"
+  },
+  "Net Label": {
+    "expected": "Имя шины",
+    "replacement": "Метка цепи"
+  },
+  "Net Port": {
+    "expected": "Порт",
+    "replacement": "Порт цепи"
+  },
+  "Net Visible": {
+    "expected": "Видимость сетки",
+    "replacement": "Видимость цепи"
+  },
+  "Net Name Conflict": {
+    "expected": "Конфликт имён шин",
+    "replacement": "Конфликт имён цепей"
+  },
+  "Net name": {
+    "expected": "Имя шины",
+    "replacement": "Имя цепи"
+  },
+  "Clearance": {
+    "expected": "Чистота",
+    "replacement": "Зазор"
+  },
+  "Pad Properties": {
+    "expected": "Параметры полигона",
+    "replacement": "Свойства контактной площадки"
+  },
+  "Pad Connection": {
+    "expected": "Подключение полигона",
+    "replacement": "Подключение контактной площадки"
+  },
+  "Track to Pad": {
+    "expected": "Дорожка к полигону",
+    "replacement": "Дорожка — площадка"
+  },
+  "Place Pad": {
+    "expected": "Вставить полигон",
+    "replacement": "Разместить площадку"
+  },
+  "Footprint...": {
+    "expected": "Шелкография...",
+    "replacement": "Посадочное место..."
+  },
+  "Footprint Attributes": {
+    "expected": "Параметры шелкографии",
+    "replacement": "Атрибуты посадочного места"
+  },
+  "Footprint Manager": {
+    "expected": "Менеджер шелкографии",
+    "replacement": "Диспетчер посадочных мест"
+  },
+  "Footprint Categories": {
+    "expected": "Виды шелкографии",
+    "replacement": "Категории посадочных мест"
+  },
+  "Footprints": {
+    "expected": "Шелкографию",
+    "replacement": "Посадочные места"
+  },
+  "Pin Map...": {
+    "expected": "Прикрепить карту...",
+    "replacement": "Соответствие выводов..."
+  },
+  "Pin Map": {
+    "expected": "Карта контактов",
+    "replacement": "Соответствие выводов"
+  },
+  "Pin": {
+    "expected": "Контакт",
+    "replacement": "Вывод"
+  },
+  "Pin Name": {
+    "expected": "Имя контакта",
+    "replacement": "Имя вывода"
+  },
+  "Pin Number": {
+    "expected": "Номер контакта",
+    "replacement": "Номер вывода"
+  },
+  "Pin Names": {
+    "expected": "Имена контактов",
+    "replacement": "Имена выводов"
+  },
+  "Pin Attributes": {
+    "expected": "Параметры контакта",
+    "replacement": "Атрибуты вывода"
+  },
+  "Spice Pin Order": {
+    "expected": "spice порядок контакта",
+    "replacement": "Порядок выводов SPICE"
+  },
+  "Spice Pin Number": {
+    "expected": "Номер контакта Spice",
+    "replacement": "Номер вывода SPICE"
+  },
+  "Hidden Pin": {
+    "expected": "Скрытый контакт",
+    "replacement": "Скрытый вывод"
+  },
+  "Place Pin": {
+    "expected": "Разместить контакт",
+    "replacement": "Разместить вывод"
+  },
+  "Component PIN information": {
+    "expected": "Информация о контактах компонента",
+    "replacement": "Сведения о выводах компонента"
+  },
+  "Part Pins": {
+    "expected": "Контакты компонентов",
+    "replacement": "Выводы компонента"
+  },
+  "Net Pins": {
+    "expected": "Подключение к шине",
+    "replacement": "Выводы цепи"
+  },
+  "Snap": {
+    "expected": "Сдвиг по сетке",
+    "replacement": "Привязка к сетке"
+  },
+  "Alt Snap": {
+    "expected": "Сдвиг (+Alt)",
+    "replacement": "Привязка по Alt"
+  },
+  "Snap Size": {
+    "expected": "Размер сдвига",
+    "replacement": "Шаг привязки"
+  },
+  "Snap size when pressing the Alt key": {
+    "expected": "Размер сдвига по сетке при нажатии клавиши Alt",
+    "replacement": "Шаг привязки при нажатии Alt"
+  },
+  "Decrease Snap Size": {
+    "expected": "Умньшение размера сдвига по сетке",
+    "replacement": "Уменьшить шаг привязки"
+  },
+  "Increase Snap Size": {
+    "expected": "Увеличение размера сдвига по сеткеIncrease Snap Size",
+    "replacement": "Увеличить шаг привязки"
+  },
+  "Highlight Net...": {
+    "expected": "Подстветить сетку...",
+    "replacement": "Подсветить цепь..."
+  },
+  "Netlist for Document": {
+    "expected": "Netlist для документа",
+    "replacement": "Список соединений документа"
+  },
+  "Netlist for Project": {
+    "expected": "Netlist для проекта",
+    "replacement": "Список соединений проекта"
+  },
+  "Download netlist": {
+    "expected": "Скачать netlist",
+    "replacement": "Скачать список соединений"
+  },
+  "Export Netlist": {
+    "expected": "Экспортировать Netlist",
+    "replacement": "Экспорт списка соединений"
+  },
+  "Please select a net": {
+    "expected": "Пожалуйста, выберите шину",
+    "replacement": "Выберите цепь"
+  },
+  "Skip Routed Nets": {
+    "expected": "Пропустить разведённые шины",
+    "replacement": "Пропустить разведённые цепи"
+  },
+  "Special Nets": {
+    "expected": "Специальные шины",
+    "replacement": "Специальные цепи"
+  },
+  "Skip Nets": {
+    "expected": "Пропустить шину",
+    "replacement": "Пропустить цепи"
+  },
+  "Router Layers": {
+    "expected": "Слои транссировки",
+    "replacement": "Слои трассировки"
+  },
+  "General Clearance": {
+    "expected": "Отступы по умолчанию",
+    "replacement": "Общий зазор"
+  },
+  "SMD Clearance": {
+    "expected": "Отступ между SMD",
+    "replacement": "Зазор между SMD-компонентами"
+  },
+  "General Clearance is invalid": {
+    "expected": "Отступ по умолчанию некорректен",
+    "replacement": "Недопустимый общий зазор"
+  },
+  "SMD Clearance is invalid": {
+    "expected": "Некорректный отступ между SMD",
+    "replacement": "Недопустимый зазор между SMD-компонентами"
+  },
+  "Annular ring of the pad/via is too small": {
+    "expected": "Annular ring of the pad/переходное отверстие слишком маленькое",
+    "replacement": "Кольцо меди площадки/переходного отверстия слишком мало"
+  },
+  "Route": {
+    "expected": "Разводка",
+    "replacement": "Трассировка"
+  },
+  "Unroute": {
+    "expected": "Удалить разводку",
+    "replacement": "Удалить трассировку"
+  },
+  "Unroute All": {
+    "expected": "Удалить всю разводку",
+    "replacement": "Удалить всю трассировку"
+  },
+  "Are you sure to unroute this net?": {
+    "expected": "Вы действительно хотить удалить разводку этой шины？",
+    "replacement": "Удалить трассировку этой цепи?"
+  },
+  "Netlabel and netFlag": {
+    "expected": "Netlabel и netFlag",
+    "replacement": "Метка цепи и метка питания"
+  },
+  "Search Components,Footprints,Modules": {
+    "expected": "Поиск компонента, корпуса, модуля",
+    "replacement": "Поиск компонентов, посадочных мест и модулей"
+  },
+  "Router is time out.": {
+    "expected": "Время трассировки вышло.",
+    "replacement": "Истекло время ожидания трассировщика."
+  },
+  "Crash": {
+    "expected": "Восстановить бекап...",
+    "replacement": "Восстановить резервную копию..."
+  },
+  "PCB Lib": {
+    "expected": "Библиотека корпусов",
+    "replacement": "Библиотека посадочных мест"
+  },
+  "PCB Module": {
+    "expected": "Модуль корпусов",
+    "replacement": "Модуль PCB"
+  },
+  "PCBLib Tools": {
+    "expected": "Инструменты библиотеки корпусов",
+    "replacement": "Инструменты библиотеки посадочных мест"
+  },
+  "Bus Entry": {
+    "expected": "Ветка шины",
+    "replacement": "Ввод в шину"
+  },
+  "Bus entry": {
+    "expected": "Ветка шины",
+    "replacement": "Ввод в шину"
+  },
+  "New Origin": {
+    "expected": "Изменить origin",
+    "replacement": "Изменить начало координат"
+  },
+  "Canvas Origin": {
+    "expected": "Центр окна редактора",
+    "replacement": "Начало координат холста"
+  },
+  "Save as a PCB Lib": {
+    "expected": "Сохранить как корпус",
+    "replacement": "Сохранить как посадочное место"
+  },
+  "Save as a PCB Module": {
+    "expected": "Сохранить как корпус",
+    "replacement": "Сохранить как модуль PCB"
+  },
+  "Please select a file backup!": {
+    "expected": "Пожалуйста, выберите файл бекапа!",
+    "replacement": "Выберите файл резервной копии!"
+  },
+  "Are you sure to remove this backup?": {
+    "expected": "Вы действительно хотите удалить этот бекап?",
+    "replacement": "Удалить эту резервную копию?"
+  },
+  "PCB Libs": {
+    "expected": "Корпуса",
+    "replacement": "Посадочные места"
+  },
+  "PCB Modules": {
+    "expected": "Модули корпусов",
+    "replacement": "Модули PCB"
+  },
+  "Document Recovery Setting": {
+    "expected": "Бекап настроек",
+    "replacement": "Настройки восстановления документов"
+  },
+  "Maximum backup level": {
+    "expected": "Максимальный уровень бекапов",
+    "replacement": "Максимальное число резервных копий"
+  },
+  "Please assign the package at right panel after created the symbol.": {
+    "expected": "Пожалуйста, укажите корпус в панели справа после создания symbol.",
+    "replacement": "После создания символа назначьте посадочное место на правой панели."
+  },
+  "Conversion to PCB has failed!": {
+    "expected": "Не удалось сконвертировать в плату!",
+    "replacement": "Не удалось перенести схему на плату!"
+  },
+  "There is an empty PCB file. Please first run Convert Project To PCB... from the schematic": {
+    "expected": "Пустой файл платы. Пожалуйста, сначала запустите конвертирование проекта в плату...",
+    "replacement": "Файл платы пуст. Сначала выполните перенос проекта на плату из редактора схем."
+  },
+  "You would better to set a package for this component now!": {
+    "expected": "Лучше указать корпус для этого компонента сейчас!",
+    "replacement": "Рекомендуется назначить посадочное место этому компоненту сейчас!"
+  },
+  "Create a new PCB Lib": {
+    "expected": "Создать новый корпус",
+    "replacement": "Создать посадочное место"
+  },
+  "Search PCB Libs": {
+    "expected": "Поиск корпусов",
+    "replacement": "Поиск посадочных мест"
+  },
+  "Due to the limitation of {0}router server{1} resources, multiple routers execute concurrently are not supported, please try again later or do it manually :-)": {
+    "expected": "Из-за ограничения ресурсов {0}сервера автотрассировщика{1} одновременный запуск нескольких трассировщик не поддерживается, пожалуйста, попробуйте позже или сделайте разводку вручную :-)",
+    "replacement": "Из-за ограничений ресурсов {0}сервера автотрассировки{1} одновременный запуск нескольких трассировщиков не поддерживается. Повторите попытку позже или выполните трассировку вручную :-)"
+  },
+  "The assigned package has been modified, please re-assign.": {
+    "expected": "Выбранный корпус был изменён, пожалуйста, измените корпус.",
+    "replacement": "Назначенное посадочное место изменено. Назначьте его повторно."
+  },
+  "Package is not assigned. Please assign a package.": {
+    "expected": "Корпус не выбран. Пожалуйста, выберите корпус.",
+    "replacement": "Посадочное место не назначено. Назначьте его."
+  },
+  "Update the symbol's package": {
+    "expected": "Обновить корпус компонента",
+    "replacement": "Обновить посадочное место символа"
+  },
+  "Invalid Package": {
+    "expected": "Некорректный корпус",
+    "replacement": "Недопустимое посадочное место"
+  },
+  "Verify the packages": {
+    "expected": "Проверить корпуса",
+    "replacement": "Проверить посадочные места"
+  },
+  "There are some invalid packages,are you sure ?": {
+    "expected": "Есть несколько некорректных корпусов, вы хотите продолжить?",
+    "replacement": "Есть недопустимые посадочные места. Продолжить?"
+  },
+  "This project already has at least one schematic sheet. When converting to PCB, EasyEDA merges all schematics under the same project. One project does not allow two same schematics. Do not save backups into projects to be converted to PCB.": {
+    "expected": "В этом проекте уже есть одна схема. При конвертации в плату, EasyEDA соединяет все схемы на одной плате. В одном проекте не может быть две одинаковых схемы. Не сохраняйте бекапы, в проектах, конвертируемых в плату.",
+    "replacement": "В проекте уже есть как минимум один лист схемы. При переносе на плату EasyEDA объединяет все схемы проекта. В одном проекте нельзя размещать две одинаковые схемы. Не сохраняйте резервные копии схем в проектах, предназначенных для переноса на плату."
+  },
+  "No valid object for cross probe selected.": {
+    "expected": "Не выбран корректный объект для cross probe.",
+    "replacement": "Не выбран подходящий объект для перекрёстного выделения."
+  }
+}

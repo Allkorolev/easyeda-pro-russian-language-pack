@@ -1,0 +1,23 @@
+{
+  "flat_additions_all": 4316,
+  "new_flat_additions": 1028,
+  "context_additions": 1852,
+  "new_context_additions": 338,
+  "context_groups": 102,
+  "guarded_corrections": 93,
+  "strict_aliases": 9,
+  "composed": 3,
+  "reference_stats": {
+    "flat_Дополнение до 0.9.0": 3286,
+    "flat_Встроенный русский": 1121,
+    "flat_Уточнён встроенный русский": 72,
+    "flat_Техническое обозначение": 34,
+    "nested_Контекст до 0.9.0": 1514,
+    "flat_Дополнение 0.9.0": 1028,
+    "flat_Не переведено": 4135,
+    "nested_Встроенный русский": 19,
+    "nested_Техническое обозначение": 10,
+    "nested_Повреждён исходник": 5,
+    "nested_Контекст 0.9.0": 338
+  }
+}

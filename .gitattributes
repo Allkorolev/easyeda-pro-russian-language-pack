@@ -1,0 +1,6 @@
+*.cmd -text
+*.js -text
+*.cjs -text
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf

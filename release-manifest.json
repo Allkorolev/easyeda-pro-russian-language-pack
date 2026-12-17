@@ -1,0 +1,25 @@
+{
+  "version": "0.9.0-test",
+  "supported_previous_versions": [
+    "0.4.0-alpha",
+    "0.5.0-test",
+    "0.6.0-test",
+    "0.7.0-test",
+    "0.8.0-test"
+  ],
+  "target_client": "4.1.128.eafc08c8",
+  "target_ui": "4.1.129.7aa82386",
+  "additions": 4316,
+  "new_additions": 1028,
+  "context_additions": 1852,
+  "context_groups": 102,
+  "corrections": 93,
+  "missing_flat": 4135,
+  "missing_context": 0,
+  "startup_loader_changed": false,
+  "payload_sha256": {
+    "layer-bar.js": "fc437b82bfee2f773d6e093b5d4bc1d2e3ec4eab13c20e5980f170fd7b8eb392",
+    "loader.cjs": "5a5d792fe2f42dc0c7fea856ab9e4ef7d84ccb4a39f13b05d0bc7fa9832a77f6",
+    "dictionary.js": "20708b23c5ebeba6782afc3e56ddd980c920ffa5b68f1532aaee9d32ea9ec8cc"
+  }
+}

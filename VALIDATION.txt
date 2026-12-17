@@ -1,0 +1,11 @@
+0.9.0-test local validation (Linux fixtures, not real EasyEDA runtime):
+PASS full supplied reference locale audit: 9676 scalar keys and 1886 contextual string leaves.
+PASS 4316 ordinary additions, 1028 new; 1852 contextual additions, 338 new, 102 groups.
+PASS all previous additions and 93 guarded corrections preserved; source keys, placeholders and HTML tags checked.
+PASS dictionary fixture: 4316 ordinary and 1852 context lookups; repeated loading; unknown key and existing values preserved.
+PASS syntax checks; loader and layer-bar byte-identical; 10/10 simulated startup cases.
+PASS 0.4.0, 0.5.0, 0.6.0, 0.7.0, 0.8.0 -> 0.9.0: same patched app.js and backup, previous flags retained, byte-exact uninstall.
+PASS fresh installation and byte-exact uninstall.
+PASS separate audit statuses: 34 flat + 10 contextual deliberate exclusions; 5 malformed contextual source entries.
+Remaining audit: 4135 flat records, 0 unprocessed valid contextual records.
+0.8.0 confirmed by user on Windows. Actual Windows runtime of 0.9.0 not verified. No machine translation service used.
